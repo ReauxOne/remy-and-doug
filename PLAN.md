@@ -145,7 +145,7 @@ They finish themselves when you do the thing, however you do it.
 - [ ] **AI sorting:** Supabase function and Claude Haiku. Understands dates and events.
 - [ ] **Notifications:** check-ins and event reminders
 - [ ] **Backup and accounts:** Sign in with Apple, cloud copy of the list
-- [ ] **Private beta:** Apple Developer account (purchased October 26, 2026, waiting for confirmation), a real build, TestFlight for friends and family
+- [ ] **Private beta:** Apple Developer account (purchased October 26, 2026, waiting for confirmation), a real build, TestFlight for friends and family. *December 19, 2026: build setup ready (bundle ID `com.remyanddoug.app`, EAS cloud builds, steps in the README). Next: EAS login, create the app in App Store Connect, first build.*
 - [ ] **Buy us a tea:** tip jar through in-app purchase, plus a donation link on the website
 - [ ] **Siri and Focus:** "Hey Siri, tell Remy…", Work Focus shows work only (needs the real build)
 - [ ] **Phone calendar and reminders connection**
