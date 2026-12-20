@@ -33,6 +33,32 @@ npx expo start
 
 Everything is stored on the device. Settings → *Load samples* / *Clear everything* resets it.
 
+## Ship a TestFlight build
+
+Builds run on Expo's servers (EAS), so Xcode isn't needed on this Mac.
+
+| | |
+|---|---|
+| Bundle ID | `com.remyanddoug.app` (iOS and Android). Permanent once the app is on the App Store. |
+| Build numbers | Managed by EAS (`appVersionSource: remote`), going up by one on each production build |
+| Encryption answer | Set to "no special encryption" in `app.json`, so App Store Connect doesn't ask on each upload |
+
+One time only:
+
+```bash
+npx eas-cli@latest login
+npx eas-cli@latest init
+```
+
+Then, for each build:
+
+```bash
+npm run build:ios     # builds in the cloud; signs in to Apple and makes certificates the first time
+npm run submit:ios    # uploads the latest build to App Store Connect for TestFlight
+```
+
+Before the first upload, create the app in [App Store Connect](https://appstoreconnect.apple.com) (My Apps → +) with the bundle ID above. Builds show up in TestFlight after Apple's processing, usually within 30 minutes. Friends and family testers need Apple's beta review once; internal testers don't.
+
 ## Code map
 
 | File | What it does |
