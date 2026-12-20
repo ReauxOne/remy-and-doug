@@ -28,8 +28,8 @@
     "ios": "expo start --ios",
     "web": "expo start --web",
     "playbook": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/playbook-check.mjs",
-    "build:ios": "eas build --platform ios --profile production",
-    "submit:ios": "eas submit --platform ios --latest"
+    "build:ios": "npx eas-cli@latest build --platform ios --profile production",
+    "submit:ios": "npx eas-cli@latest submit --platform ios --latest"
   },
   "private": true
 }
