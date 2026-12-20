@@ -14,14 +14,12 @@
         "tinted": "./assets/icon-tinted.png"
       },
       "bundleIdentifier": "com.remyanddoug.app",
-      "buildNumber": "1",
       "config": {
         "usesNonExemptEncryption": false
       }
     },
     "android": {
       "package": "com.remyanddoug.app",
-      "versionCode": 1,
       "adaptiveIcon": {
         "backgroundColor": "#FFFFFF",
         "foregroundImage": "./assets/android-icon-foreground.png",
